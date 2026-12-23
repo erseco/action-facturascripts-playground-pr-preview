@@ -1,5 +1,9 @@
 # FacturaScripts Playground PR Preview Action
 
+[![CI](https://github.com/erseco/action-facturascripts-playground-pr-preview/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erseco/action-facturascripts-playground-pr-preview/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/erseco/action-facturascripts-playground-pr-preview)](https://github.com/erseco/action-facturascripts-playground-pr-preview/releases/latest)
+[![Playground](https://img.shields.io/badge/Playground-Try%20it-007bff)](https://erseco.github.io/facturascripts-playground/)
+
 A GitHub Action that automatically posts or updates a sticky pull request comment containing a preview link to [FacturaScripts Playground](https://erseco.github.io/facturascripts-playground/) for any plugin, extension, or project ZIP.
 
 ## Usage
@@ -70,7 +74,7 @@ A GitHub Action that automatically posts or updates a sticky pull request commen
 | `description` | ❌ | `Preview this PR in FacturaScripts Playground` | Blueprint meta description |
 | `author` | ❌ | `erseco` | Blueprint meta author |
 | `playground-url` | ❌ | `https://erseco.github.io/facturascripts-playground/` | Base URL of the FacturaScripts Playground |
-| `image-url` | ❌ | *(playground logo)* | URL of the image to display in the PR comment |
+| `image-url` | ❌ | *(Playground button)* | URL of the image to display in the PR comment |
 | `comment-marker` | ❌ | `facturascripts-playground-preview` | Hidden HTML marker used to identify and deduplicate the sticky PR comment, and as the base for the `:start`/`:end` markers in description mode |
 | `extra-text` | ❌ | — | Optional text/HTML appended after the preview (useful for testing instructions) |
 | `restore-button-if-removed` | ❌ | `true` | In `append-to-description` mode, restore the preview block if the PR author removed it |

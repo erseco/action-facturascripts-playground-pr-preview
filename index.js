@@ -30,7 +30,7 @@ async function run() {
       'https://erseco.github.io/facturascripts-playground/';
     const imageUrl =
       core.getInput('image-url') ||
-      'https://raw.githubusercontent.com/erseco/facturascripts-playground/refs/heads/main/ogimage.png';
+      'https://raw.githubusercontent.com/erseco/facturascripts-playground/main/assets/playground-preview-button.svg';
     const commentMarker =
       core.getInput('comment-marker') || 'facturascripts-playground-preview';
     const extraText = (core.getInput('extra-text') || '').trim();

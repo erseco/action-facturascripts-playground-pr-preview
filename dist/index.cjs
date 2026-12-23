@@ -24390,9 +24390,8 @@ function buildPreviewBody(previewUrl, imageUrl, extraText) {
   let body = `## FacturaScripts Playground Preview
 
 <a href="${previewUrl}">
-  <img src="${imageUrl}" alt="Open this PR in FacturaScripts Playground" width="220">
-</a><br>
-<small><a href="${previewUrl}">Try this PR in your browser</a></small>
+  <img src="${imageUrl}" alt="Open this PR in FacturaScripts Playground" width="224">
+</a>
 
 This preview was generated automatically from the PR branch ZIP.`;
   if (typeof extraText === "string" && extraText.trim()) {
@@ -24462,7 +24461,7 @@ async function run() {
     const description = getInput("description") || "Preview this PR in FacturaScripts Playground";
     const author = getInput("author") || "erseco";
     const playgroundUrl = getInput("playground-url") || "https://erseco.github.io/facturascripts-playground/";
-    const imageUrl = getInput("image-url") || "https://raw.githubusercontent.com/erseco/facturascripts-playground/refs/heads/main/ogimage.png";
+    const imageUrl = getInput("image-url") || "https://raw.githubusercontent.com/erseco/facturascripts-playground/main/assets/playground-preview-button.svg";
     const commentMarker = getInput("comment-marker") || "facturascripts-playground-preview";
     const extraText = (getInput("extra-text") || "").trim();
     const prNumberInput = getInput("pr-number");
