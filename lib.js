@@ -267,9 +267,8 @@ function buildPreviewBody(previewUrl, imageUrl, extraText) {
   let body = `## FacturaScripts Playground Preview
 
 <a href="${previewUrl}">
-  <img src="${imageUrl}" alt="Open this PR in FacturaScripts Playground" width="220">
-</a><br>
-<small><a href="${previewUrl}">Try this PR in your browser</a></small>
+  <img src="${imageUrl}" alt="Open this PR in FacturaScripts Playground" width="224">
+</a>
 
 This preview was generated automatically from the PR branch ZIP.`;
   if (typeof extraText === 'string' && extraText.trim()) {
